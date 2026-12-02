@@ -77,6 +77,8 @@ This step extracts raw data effectively from a website. This structured data can
 
 Extract clean markdown from websites using Firecrawl for dataset preparation.
 
+**Tip:** If you’d rather start from a ready-made dataset than scrape a site yourself, you can pull one through [**Firecrawl Alexandria**](https://www.firecrawl.dev/alexandria), then generate the Alpaca-format training pairs with CAMEL-AI as shown below.
+
 ### **2. How to Create Labeled Datasets with CAMEL-AI for Fine-Tuning**
 
 Transform the Markdown content into labeled datasets using CAMEL-AI Agents.
