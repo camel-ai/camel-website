@@ -18,10 +18,10 @@
     },
     {
       "id": "traceroot",
-      "name": "TraceRoot",
+      "name": "traceroot",
       "logo": true,
       "showText": false,
-      "url": "https://github.com/camel-ai/camel/blob/master/examples/debug/traceroot_example.py"
+      "url": "https://docs.camel-ai.org/reference/camel.utils.traceroot"
     }
   ]
 }
