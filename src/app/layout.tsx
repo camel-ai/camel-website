@@ -154,7 +154,8 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://www.camel-ai.org/",
+    // Relative to the current route, so pages that inherit this point to themselves.
+    canonical: "./",
   },
   verification: {
     google: "a8ucbvO0e8WxdSmRILn0u4TV_WrPUg0ljSK2LnnGI9s",
